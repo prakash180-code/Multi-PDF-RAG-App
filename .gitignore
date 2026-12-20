@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+venv_*/
+.env/
+
+# Environment variables and API keys
+.env
+.env.*
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Generated vector database
+faiss_index/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE settings
+.vscode/
+# Screen recordings
+*.mp4
